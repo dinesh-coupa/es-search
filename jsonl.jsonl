@@ -1,0 +1,5 @@
+{"Question":"What does a draft copy of an app do?","Answer":"update an existing App Studio app using a draft copy"}
+{"Question":"What does a draft copy of an app do?","Answer":"an app designer can use to make and test changes safely without affecting the live version of the app"}
+{"Question":"What does DDM stand for?","Answer":"Decision Data Model"}
+{"Question":"What is the database copy limit?","Answer":"20 GB"}
+{"Question":"If the database is larger than 20 GB, what is copied, instead?","Answer":"the schema of the database"}
